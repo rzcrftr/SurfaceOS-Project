@@ -1,0 +1,8 @@
+    {"__ZN27AMDRadeonX6000_AMDHWChannel5resetEv",0x88,0x8539bd489bc48943ULL},
+    {"__ZN27AMDRadeonX6000_AMDHWChannel4freeEv",0xd4,0x9bb7320959b75403ULL},
+    {"__ZN27AMDRadeonX6000_AMDHWChannel16timestampUpdatedEv",0x6e,0xb20d2d1d25fbfdacULL},
+    {"__ZN32AMDRadeonX6000_AMDVCN2EncChannel27commitIndirectCommandBufferEP30AMD_SUBMIT_COMMAND_BUFFER_INFO",0x1b4,0xd40738b265eb5986ULL},
+    {"__ZN32AMDRadeonX6000_AMDVCN2DecChannel27commitIndirectCommandBufferEP30AMD_SUBMIT_COMMAND_BUFFER_INFO",0x1b4,0x65137933220f751bULL},
+    {"__ZN27AMDRadeonX6000_AMDHWChannel19submitCommandBufferEP30AMD_SUBMIT_COMMAND_BUFFER_INFO",0x29a,0xf9eb1376b99ee439ULL},
+    {"__ZN29AMDRadeonX6000_AMDSWScheduler16timestampUpdatedEmPVKjPj",0x1fc,0x5b66e0a468da8a60ULL},
+    {"__ZN29AMDRadeonX6000_AMDSWScheduler7advanceERNS_12HwChannelCtxE",0x54a,0x7a133b7f13c627a3ULL},

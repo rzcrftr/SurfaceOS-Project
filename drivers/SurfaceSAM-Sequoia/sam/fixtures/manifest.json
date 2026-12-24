@@ -1,0 +1,23 @@
+{
+  "source": "sanitized ACPI resource templates from the target Surface Laptop 4; original capture is not included",
+  "buffers": {
+    "uart": {
+      "offset": 5635,
+      "length": 30,
+      "sha256": "8cf279be19ac9726d04dd359a3fd8d7df438cb9794cf027469b0ea54af77678c",
+      "origin": "constant _CRS resource template in captured DSDT"
+    },
+    "gpio": {
+      "offset": 5552,
+      "length": 35,
+      "sha256": "b17eb25be2c76c603b119fb6a0877f28e7755fff2a2a8cfb5e6352690fbdb2f7",
+      "origin": "constant _CRS resource template in captured DSDT"
+    },
+    "sam": {
+      "offset": 7915,
+      "length": 104,
+      "sha256": "5041b93a5bc97b27f676067a06241f7b69014a18e27e796b1169262741a89363",
+      "origin": "static SBUF initializer; _INI can change baud/pins at runtime"
+    }
+  }
+}

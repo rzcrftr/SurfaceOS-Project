@@ -1,0 +1,4 @@
+#ifndef SURFACE_SAM_VERSION_H
+#define SURFACE_SAM_VERSION_H
+#define SURFACE_SAM_VERSION "0.4.13"
+#endif
