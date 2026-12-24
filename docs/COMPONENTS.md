@@ -19,7 +19,7 @@ I used AI to develop and revise the custom source documented here. Third-party p
 
 ## OpenCore profile in text
 
-I start this Sequoia setup with OpenCore on the AMD Surface Laptop 4 described above. The active profile has the eight ACPI tables listed below, 26 enabled kernel entries in the component inventory, and a separate Renoir OpenGL provider. The listed hardware, OS build, active components and their versions describe the configuration that currently runs on my laptop.
+I start this Sequoia setup with [OpenCore by Acidanthera](https://github.com/acidanthera/OpenCorePkg) on the AMD Surface Laptop 4 described above. The active profile has the eight ACPI tables listed below, 26 enabled kernel entries in the component inventory, and a separate Renoir OpenGL provider. The listed hardware, OS build, active components and their versions describe the configuration that currently runs on my laptop.
 
 The OpenCore configuration file and the machine-specific values are not included. This section records the profile as text and does not provide a configuration file.
 
@@ -44,25 +44,25 @@ The active OpenCore profile also loaded SurfacePciePowerProbe 1.0.0. The availab
 
 ## Third-party kexts enabled in the same boot
 
-I list these because they are part of the working configuration. Their upstream source is not duplicated in this repository.
+I list these because they are part of the working configuration. The project links credit their upstream authors. Their full source trees are not duplicated here; the small VirtualSMC SDK subset used by SurfaceNativeALS is included with its license notice. Version numbers describe the components loaded on my laptop.
 
-| Component | Loaded version | Role |
-| --- | ---: | --- |
-| Lilu | 1.7.2 | Kext plugin framework used by several drivers. |
-| NootedRed | 0.9.0 | Renoir integrated graphics support. |
-| NVMeFix | 1.1.3 | NVMe compatibility and power handling. |
-| VirtualSMC | 1.3.8 | SMC compatibility layer. |
-| AMDRyzenCPUPowerManagement | 0.7.9 | Third-party CPU power-management dependency. |
-| ForbiddenItlwm | 0.7.0 | Intel AX200 Wi-Fi; its source and license are maintained in a separate project. |
-| IntelBluetoothFirmware | 2.5.3 | Intel Bluetooth firmware support. |
-| BlueToolFixup | 2.7.2 | Bluetooth support for current macOS versions. |
-| BTLEAdvFixup | 0.9.9 | Bluetooth Low Energy advertising used by AirDrop. |
-| VoodooHDA | 3.7.1 | Audio driver. |
-| VoodooGPIO | 1.1 | GPIO support for the Surface input stack. |
-| VoodooI2C | 2.9.1 | I2C input transport. |
-| VoodooI2CServices | 1.0 | I2C support services. |
-| VoodooI2CHID | 1.0 | HID devices on the I2C input stack. |
-| VoodooInput | 1.1.6 | macOS input-device interface. |
-| USBToolBox and UTBMap | Version not recorded here | USB mapping and port definitions for this machine. |
+| Component | Loaded version | Role | Upstream project |
+| --- | ---: | --- | --- |
+| Lilu | 1.7.2 | Kext plugin framework used by several drivers. | [acidanthera/Lilu](https://github.com/acidanthera/Lilu) |
+| NootedRed | 0.9.0 | Renoir integrated graphics support. | [GitHub source archive](https://github.com/ChefKissInc/NootedRed) (archived; moved to [git.chefkiss.dev/AppleHax/NootedRed](https://git.chefkiss.dev/AppleHax/NootedRed)) |
+| NVMeFix | 1.1.3 | NVMe compatibility and power handling. | [acidanthera/NVMeFix](https://github.com/acidanthera/NVMeFix) |
+| VirtualSMC | 1.3.8 | SMC compatibility layer. | [acidanthera/VirtualSMC](https://github.com/acidanthera/VirtualSMC) |
+| AMDRyzenCPUPowerManagement | 0.7.9 | Third-party CPU power-management dependency. | [trulyspinach/SMCAMDProcessor](https://github.com/trulyspinach/SMCAMDProcessor) |
+| ForbiddenItlwm | 0.7.0 | Intel AX200 Wi-Fi. | [retropineaple/ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm), based on [OpenIntelWireless/itlwm](https://github.com/OpenIntelWireless/itlwm) |
+| IntelBluetoothFirmware | 2.5.3 | Intel Bluetooth firmware support. | [OpenIntelWireless/IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware) |
+| BlueToolFixup | 2.7.2 | Bluetooth support for current macOS versions. | [acidanthera/BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM) |
+| BTLEAdvFixup | 0.9.9 | Bluetooth Low Energy advertising used by AirDrop. | [retropineaple/ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm) |
+| VoodooHDA | 3.7.1 | Audio driver. | [CloverHackyColor/VoodooHDA](https://github.com/CloverHackyColor/VoodooHDA) (upstream; local speaker patch match is unverified) |
+| VoodooGPIO | 1.1 | GPIO support for the Surface input stack. | [VoodooI2C/VoodooI2C](https://github.com/VoodooI2C/VoodooI2C) |
+| VoodooI2C | 2.9.1 | I2C input transport. | [VoodooI2C/VoodooI2C](https://github.com/VoodooI2C/VoodooI2C) |
+| VoodooI2CServices | 1.0 | I2C support services. | [VoodooI2C/VoodooI2C](https://github.com/VoodooI2C/VoodooI2C) |
+| VoodooI2CHID | 1.0 | HID devices on the I2C input stack. | [VoodooI2C/VoodooI2C](https://github.com/VoodooI2C/VoodooI2C) |
+| VoodooInput | 1.1.6 | macOS input-device interface. | [VoodooI2C/VoodooI2C](https://github.com/VoodooI2C/VoodooI2C) |
+| USBToolBox and UTBMap | Version not recorded here | USB mapping and port definitions for this machine. | [USBToolBox/kext](https://github.com/USBToolBox/kext); UTBMap is machine-specific. |
 
 The OpenCore configuration file, full EFI, generated kext bundles, Apple graphics binaries and machine-specific USB map are not included. The inventory above describes the 26 enabled kernel entries; disabled entries are not part of the current profile.
